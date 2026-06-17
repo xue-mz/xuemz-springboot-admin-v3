@@ -1,0 +1,18 @@
+package cn.xuemz.pojo.dto;
+
+import cn.xuemz.utils.PageUtil;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+
+import java.io.Serializable;
+
+/**
+ * ${explain}分页查询入参
+ *
+ * @author ${author}
+ * date ${createDate}
+ */
+@EqualsAndHashCode(callSuper = true)
+@Data
+public class Find${className}PageDto extends PageUtil implements Serializable {
+}

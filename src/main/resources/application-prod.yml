@@ -1,0 +1,38 @@
+# 生产环境配置：数据库、Redis 密码必须通过环境变量注入
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL_XUEMZ_SPRINGBOOT_ADMIN_V3}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    hikari:
+      maximum-pool-size: 30
+  data:
+    redis:
+      host: ${SPRING_REDIS_HOST}
+      port: ${SPRING_REDIS_PORT}
+      password: ${SPRING_REDIS_PASSWORD}
+      database: ${SPRING_REDIS_DATABASE:1}
+      lettuce:
+        pool:
+          max-active: 32
+          max-idle: 16
+          min-idle: 4
+          max-wait: 3s
+
+logging:
+  level:
+    cn.xuemz: INFO
+    root: WARN
+
+xuemz:
+  log:
+    request:
+      log-headers: false
+      log-params: false
+      log-response: false
+  codegen:
+    enabled: false
+security:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-ms: ${JWT_EXPIRATION_MS}

@@ -1,0 +1,13 @@
+package cn.xuemz.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import cn.xuemz.pojo.entity.${className}Do;
+
+/**
+ * ${explain}
+ *
+ * @author ${author}
+ * date ${createDate}
+ */
+public interface ${className}Mapper extends BaseMapper<${className}Do> {
+}

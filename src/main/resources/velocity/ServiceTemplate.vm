@@ -1,0 +1,17 @@
+package cn.xuemz.service;
+
+import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import cn.xuemz.mapper.${className}Mapper;
+import org.springframework.stereotype.Service;
+import cn.xuemz.pojo.entity.${className}Do;
+
+/**
+ * ${explain}
+ *
+ * @author ${author}
+ * date ${createDate}
+ */
+@Service
+public class ${className}Service extends ServiceImpl<${className}Mapper, ${className}Do> {
+
+}
